@@ -112,5 +112,6 @@ public class CircularLinkedList<E> {
         public void setNext(Node<E> next) {
             this.next = next;
         }
+        
     }
 }
